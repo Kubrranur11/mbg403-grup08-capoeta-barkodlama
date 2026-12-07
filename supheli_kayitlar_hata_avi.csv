@@ -1,0 +1,159 @@
+Kayit_ID,Kaynak,Etiketli_Tur,Tur_Ici_En_Yakin_K2P,En_Yakin_Baska_Tur,En_Yakin_Baska_Tur_Kaydi,Baska_Tur_Min_K2P,Esit_Uzaklikta_Turler,Durum
+MH592437.1,NCBI,Capoeta aydinensis,0.00196,Capoeta bergamae,CAPT064-10,-0.0,Capoeta bergamae,Yanlış: başka tür daha yakın
+MH592438.1,NCBI,Capoeta aydinensis,0.00196,Capoeta bergamae,CAPT066-10,-0.0,Capoeta bergamae,Yanlış: başka tür daha yakın
+CAPT120-12,BOLD,Capoeta banarescui,0.0366,Capoeta capoeta,MW564550.1,-0.0,Capoeta capoeta; Capoeta ekmekciae,Yanlış: başka tür daha yakın
+GBMIN118451-17,BOLD,Capoeta barroisi,0.00196,Capoeta mandica,KU899133.1,-0.0,Capoeta mandica,Yanlış: başka tür daha yakın
+GBMIN128139-17,BOLD,Capoeta buhsei,0.00592,Capoeta coadi,KU899131.1,-0.0,Capoeta coadi; Capoeta damascina,Yanlış: başka tür daha yakın
+GBMIN93762-17,BOLD,Capoeta capoeta,0.01392,Capoeta aculeata,GBMIN128137-17,0.00196,Capoeta aculeata,Yanlış: başka tür daha yakın
+PX472986.1,NCBI,Capoeta capoeta,0.00196,Capoeta heratensis,MW649245.1,-0.0,Capoeta heratensis,Yanlış: başka tür daha yakın
+AP011183.1,NCBI,Capoeta damascina,0.01793,Capoeta coadi,KU899131.1,-0.0,Capoeta buhsei; Capoeta coadi,Yanlış: başka tür daha yakın
+GBMIN123231-17,BOLD,Capoeta damascina,0.00394,Capoeta umbla,KT633586.1,0.00197,Capoeta umbla,Yanlış: başka tür daha yakın
+KJ552918.1,NCBI,Capoeta mauricii,0.00196,Capoeta pestai,MH592457.1,-0.0,Capoeta pestai,Yanlış: başka tür daha yakın
+KT633596.1,NCBI,Capoeta mauricii,0.00196,Capoeta pestai,MH592458.1,-0.0,Capoeta pestai,Yanlış: başka tür daha yakın
+KU312395.1,NCBI,Capoeta turani,0.07791,Capoeta damascina,KU312358.1,-0.0,Capoeta damascina,Yanlış: başka tür daha yakın
+KT633586.1,NCBI,Capoeta umbla,0.00594,Capoeta damascina,GBMIN123231-17,0.00197,Capoeta damascina,Yanlış: başka tür daha yakın
+KJ552868.1,NCBI,Capoeta angorae,-0.0,Capoeta damascina,KU892581.1,-0.0,Capoeta damascina,Belirsiz: başka türle aynı/eşit uzaklıkta
+KJ553074.1,NCBI,Capoeta angorae,-0.0,Capoeta damascina,KU892581.1,-0.0,Capoeta damascina,Belirsiz: başka türle aynı/eşit uzaklıkta
+CAPT071-10,BOLD,Capoeta baliki,-0.0,Capoeta tinca,MH592461.1,-0.0,Capoeta tinca,Belirsiz: başka türle aynı/eşit uzaklıkta
+CAPT072-10,BOLD,Capoeta baliki,-0.0,Capoeta tinca,MH592461.1,-0.0,Capoeta tinca,Belirsiz: başka türle aynı/eşit uzaklıkta
+CAPT073-10,BOLD,Capoeta baliki,-0.0,Capoeta tinca,MH592461.1,-0.0,Capoeta tinca,Belirsiz: başka türle aynı/eşit uzaklıkta
+CAPT074-10,BOLD,Capoeta baliki,-0.0,Capoeta tinca,MH592461.1,-0.0,Capoeta tinca,Belirsiz: başka türle aynı/eşit uzaklıkta
+CAPT075-10,BOLD,Capoeta baliki,-0.0,Capoeta tinca,MH592461.1,-0.0,Capoeta tinca,Belirsiz: başka türle aynı/eşit uzaklıkta
+GBMIN128138-17,BOLD,Capoeta barroisi,0.00196,Capoeta mandica,KU899133.1,0.00196,Capoeta mandica,Belirsiz: başka türle aynı/eşit uzaklıkta
+CAPT064-10,BOLD,Capoeta bergamae,-0.0,Capoeta aydinensis,MH592437.1,-0.0,Capoeta aydinensis,Belirsiz: başka türle aynı/eşit uzaklıkta
+CAPT066-10,BOLD,Capoeta bergamae,-0.0,Capoeta aydinensis,MH592438.1,-0.0,Capoeta aydinensis,Belirsiz: başka türle aynı/eşit uzaklıkta
+CAPT067-10,BOLD,Capoeta bergamae,-0.0,Capoeta aydinensis,MH592438.1,-0.0,Capoeta aydinensis,Belirsiz: başka türle aynı/eşit uzaklıkta
+CAPT068-10,BOLD,Capoeta bergamae,-0.0,Capoeta aydinensis,MH592437.1,-0.0,Capoeta aydinensis,Belirsiz: başka türle aynı/eşit uzaklıkta
+CAPT069-10,BOLD,Capoeta bergamae,-0.0,Capoeta aydinensis,MH592438.1,-0.0,Capoeta aydinensis,Belirsiz: başka türle aynı/eşit uzaklıkta
+CAPT070-10,BOLD,Capoeta bergamae,-0.0,Capoeta aydinensis,MH592437.1,-0.0,Capoeta aydinensis,Belirsiz: başka türle aynı/eşit uzaklıkta
+ANGBF51030-19,BOLD,Capoeta capoeta,-0.0,Capoeta ekmekciae,MH592454.1,-0.0,Capoeta banarescui; Capoeta ekmekciae,Belirsiz: başka türle aynı/eşit uzaklıkta
+ANGBF51031-19,BOLD,Capoeta capoeta,-0.0,Capoeta ekmekciae,MH592454.1,-0.0,Capoeta banarescui; Capoeta ekmekciae,Belirsiz: başka türle aynı/eşit uzaklıkta
+CAPT188-12,BOLD,Capoeta capoeta,-0.0,Capoeta ekmekciae,MH592454.1,-0.0,Capoeta banarescui; Capoeta ekmekciae,Belirsiz: başka türle aynı/eşit uzaklıkta
+CAPT189-12,BOLD,Capoeta capoeta,0.00196,Capoeta ekmekciae,MH592454.1,0.00196,Capoeta banarescui; Capoeta ekmekciae,Belirsiz: başka türle aynı/eşit uzaklıkta
+GBMIN128140-17,BOLD,Capoeta capoeta,-0.0,Capoeta heratensis,MW649244.1,-0.0,Capoeta heratensis,Belirsiz: başka türle aynı/eşit uzaklıkta
+HM536852.1,NCBI,Capoeta capoeta,-0.0,Capoeta heratensis,MW649244.1,-0.0,Capoeta heratensis,Belirsiz: başka türle aynı/eşit uzaklıkta
+MH592450.1,NCBI,Capoeta capoeta,0.00196,Capoeta ekmekciae,MH592454.1,0.00196,Capoeta banarescui; Capoeta ekmekciae,Belirsiz: başka türle aynı/eşit uzaklıkta
+MW564275.1,NCBI,Capoeta capoeta,-0.0,Capoeta ekmekciae,MH592454.1,-0.0,Capoeta banarescui; Capoeta ekmekciae,Belirsiz: başka türle aynı/eşit uzaklıkta
+MW564282.1,NCBI,Capoeta capoeta,-0.0,Capoeta ekmekciae,MH592454.1,-0.0,Capoeta banarescui; Capoeta ekmekciae,Belirsiz: başka türle aynı/eşit uzaklıkta
+MW564285.1,NCBI,Capoeta capoeta,-0.0,Capoeta ekmekciae,MH592454.1,-0.0,Capoeta banarescui; Capoeta ekmekciae,Belirsiz: başka türle aynı/eşit uzaklıkta
+MW564382.1,NCBI,Capoeta capoeta,-0.0,Capoeta ekmekciae,MH592454.1,-0.0,Capoeta banarescui; Capoeta ekmekciae,Belirsiz: başka türle aynı/eşit uzaklıkta
+MW564385.1,NCBI,Capoeta capoeta,-0.0,Capoeta ekmekciae,MH592454.1,-0.0,Capoeta banarescui; Capoeta ekmekciae,Belirsiz: başka türle aynı/eşit uzaklıkta
+MW564394.1,NCBI,Capoeta capoeta,-0.0,Capoeta ekmekciae,MH592454.1,-0.0,Capoeta banarescui; Capoeta ekmekciae,Belirsiz: başka türle aynı/eşit uzaklıkta
+MW564430.1,NCBI,Capoeta capoeta,-0.0,Capoeta ekmekciae,MH592454.1,-0.0,Capoeta banarescui; Capoeta ekmekciae,Belirsiz: başka türle aynı/eşit uzaklıkta
+MW564463.1,NCBI,Capoeta capoeta,-0.0,Capoeta ekmekciae,MH592454.1,-0.0,Capoeta banarescui; Capoeta ekmekciae,Belirsiz: başka türle aynı/eşit uzaklıkta
+MW564514.1,NCBI,Capoeta capoeta,-0.0,Capoeta ekmekciae,MH592454.1,-0.0,Capoeta banarescui; Capoeta ekmekciae,Belirsiz: başka türle aynı/eşit uzaklıkta
+MW564523.1,NCBI,Capoeta capoeta,-0.0,Capoeta ekmekciae,MH592454.1,-0.0,Capoeta banarescui; Capoeta ekmekciae,Belirsiz: başka türle aynı/eşit uzaklıkta
+MW564550.1,NCBI,Capoeta capoeta,-0.0,Capoeta ekmekciae,MH592454.1,-0.0,Capoeta banarescui; Capoeta ekmekciae,Belirsiz: başka türle aynı/eşit uzaklıkta
+KT633587.1,NCBI,Capoeta coadi,-0.0,Capoeta damascina,AP011183.1,-0.0,Capoeta buhsei; Capoeta damascina,Belirsiz: başka türle aynı/eşit uzaklıkta
+KT633588.1,NCBI,Capoeta coadi,-0.0,Capoeta damascina,AP011183.1,-0.0,Capoeta buhsei; Capoeta damascina,Belirsiz: başka türle aynı/eşit uzaklıkta
+KT633589.1,NCBI,Capoeta coadi,-0.0,Capoeta damascina,AP011183.1,-0.0,Capoeta buhsei; Capoeta damascina,Belirsiz: başka türle aynı/eşit uzaklıkta
+KT633590.1,NCBI,Capoeta coadi,-0.0,Capoeta damascina,AP011183.1,-0.0,Capoeta buhsei; Capoeta damascina,Belirsiz: başka türle aynı/eşit uzaklıkta
+KU564294.1,NCBI,Capoeta coadi,-0.0,Capoeta damascina,AP011183.1,-0.0,Capoeta buhsei; Capoeta damascina,Belirsiz: başka türle aynı/eşit uzaklıkta
+KU564295.1,NCBI,Capoeta coadi,-0.0,Capoeta damascina,AP011183.1,-0.0,Capoeta buhsei; Capoeta damascina,Belirsiz: başka türle aynı/eşit uzaklıkta
+KU899131.1,NCBI,Capoeta coadi,-0.0,Capoeta damascina,AP011183.1,-0.0,Capoeta buhsei; Capoeta damascina,Belirsiz: başka türle aynı/eşit uzaklıkta
+KU925892.1,NCBI,Capoeta coadi,-0.0,Capoeta damascina,AP011183.1,-0.0,Capoeta buhsei; Capoeta damascina,Belirsiz: başka türle aynı/eşit uzaklıkta
+KU925893.1,NCBI,Capoeta coadi,-0.0,Capoeta damascina,AP011183.1,-0.0,Capoeta buhsei; Capoeta damascina,Belirsiz: başka türle aynı/eşit uzaklıkta
+CAPT034-10,BOLD,Capoeta damascina,-0.0,Capoeta angorae,KJ553074.1,-0.0,Capoeta angorae,Belirsiz: başka türle aynı/eşit uzaklıkta
+CAPT035-10,BOLD,Capoeta damascina,-0.0,Capoeta angorae,KJ553074.1,-0.0,Capoeta angorae,Belirsiz: başka türle aynı/eşit uzaklıkta
+CAPT036-10,BOLD,Capoeta damascina,-0.0,Capoeta angorae,KJ553074.1,-0.0,Capoeta angorae,Belirsiz: başka türle aynı/eşit uzaklıkta
+KT633592.1,NCBI,Capoeta damascina,0.00197,Capoeta turani,KU312395.1,0.00197,Capoeta turani,Belirsiz: başka türle aynı/eşit uzaklıkta
+KU312353.1,NCBI,Capoeta damascina,-0.0,Capoeta turani,KU312395.1,-0.0,Capoeta turani,Belirsiz: başka türle aynı/eşit uzaklıkta
+KU312358.1,NCBI,Capoeta damascina,-0.0,Capoeta turani,KU312395.1,-0.0,Capoeta turani,Belirsiz: başka türle aynı/eşit uzaklıkta
+KU892581.1,NCBI,Capoeta damascina,-0.0,Capoeta angorae,KJ553074.1,-0.0,Capoeta angorae,Belirsiz: başka türle aynı/eşit uzaklıkta
+KU892582.1,NCBI,Capoeta damascina,0.00997,Capoeta umbla,MH592465.1,0.00997,Capoeta umbla,Belirsiz: başka türle aynı/eşit uzaklıkta
+KU892583.1,NCBI,Capoeta damascina,-0.0,Capoeta umbla,MH592465.1,-0.0,Capoeta umbla,Belirsiz: başka türle aynı/eşit uzaklıkta
+OR038186.1,NCBI,Capoeta damascina,-0.0,Capoeta umbla,MH592465.1,-0.0,Capoeta umbla,Belirsiz: başka türle aynı/eşit uzaklıkta
+OR038187.1,NCBI,Capoeta damascina,-0.0,Capoeta umbla,MH592465.1,-0.0,Capoeta umbla,Belirsiz: başka türle aynı/eşit uzaklıkta
+OR038188.1,NCBI,Capoeta damascina,0.00196,Capoeta umbla,MH592465.1,0.00196,Capoeta umbla,Belirsiz: başka türle aynı/eşit uzaklıkta
+OR038190.1,NCBI,Capoeta damascina,-0.0,Capoeta umbla,MH592465.1,-0.0,Capoeta umbla,Belirsiz: başka türle aynı/eşit uzaklıkta
+OR038191.1,NCBI,Capoeta damascina,-0.0,Capoeta umbla,MH592465.1,-0.0,Capoeta umbla,Belirsiz: başka türle aynı/eşit uzaklıkta
+CAPT137-12,BOLD,Capoeta ekmekciae,-0.0,Capoeta capoeta,MW564550.1,-0.0,Capoeta banarescui; Capoeta capoeta,Belirsiz: başka türle aynı/eşit uzaklıkta
+MH592454.1,NCBI,Capoeta ekmekciae,-0.0,Capoeta capoeta,MW564550.1,-0.0,Capoeta banarescui; Capoeta capoeta,Belirsiz: başka türle aynı/eşit uzaklıkta
+CAPT014-10,BOLD,Capoeta erhani,-0.0,Capoeta turani,KU899114.1,-0.0,Capoeta turani,Belirsiz: başka türle aynı/eşit uzaklıkta
+CAPT015-10,BOLD,Capoeta erhani,-0.0,Capoeta turani,KU899114.1,-0.0,Capoeta turani,Belirsiz: başka türle aynı/eşit uzaklıkta
+CAPT016-10,BOLD,Capoeta erhani,-0.0,Capoeta turani,KU899114.1,-0.0,Capoeta turani,Belirsiz: başka türle aynı/eşit uzaklıkta
+CAPT017-10,BOLD,Capoeta erhani,-0.0,Capoeta turani,KU899114.1,-0.0,Capoeta turani,Belirsiz: başka türle aynı/eşit uzaklıkta
+CAPT018-10,BOLD,Capoeta erhani,-0.0,Capoeta turani,KU899114.1,-0.0,Capoeta turani,Belirsiz: başka türle aynı/eşit uzaklıkta
+CAPT019-10,BOLD,Capoeta erhani,-0.0,Capoeta turani,KU899114.1,-0.0,Capoeta turani,Belirsiz: başka türle aynı/eşit uzaklıkta
+CAPT020-10,BOLD,Capoeta erhani,-0.0,Capoeta turani,KU899114.1,-0.0,Capoeta turani,Belirsiz: başka türle aynı/eşit uzaklıkta
+CAPT021-10,BOLD,Capoeta erhani,-0.0,Capoeta turani,KU899114.1,-0.0,Capoeta turani,Belirsiz: başka türle aynı/eşit uzaklıkta
+KJ552767.1,NCBI,Capoeta erhani,-0.0,Capoeta turani,KU899114.1,-0.0,Capoeta turani,Belirsiz: başka türle aynı/eşit uzaklıkta
+KJ552806.1,NCBI,Capoeta erhani,-0.0,Capoeta turani,KU899114.1,-0.0,Capoeta turani,Belirsiz: başka türle aynı/eşit uzaklıkta
+KJ553067.1,NCBI,Capoeta erhani,-0.0,Capoeta turani,KU899114.1,-0.0,Capoeta turani,Belirsiz: başka türle aynı/eşit uzaklıkta
+KJ553087.1,NCBI,Capoeta erhani,-0.0,Capoeta turani,KU899114.1,-0.0,Capoeta turani,Belirsiz: başka türle aynı/eşit uzaklıkta
+KU892586.1,NCBI,Capoeta erhani,-0.0,Capoeta turani,KU899114.1,-0.0,Capoeta turani,Belirsiz: başka türle aynı/eşit uzaklıkta
+KU892587.1,NCBI,Capoeta erhani,-0.0,Capoeta turani,KU899114.1,-0.0,Capoeta turani,Belirsiz: başka türle aynı/eşit uzaklıkta
+MH592455.1,NCBI,Capoeta erhani,-0.0,Capoeta turani,KU899114.1,-0.0,Capoeta turani,Belirsiz: başka türle aynı/eşit uzaklıkta
+MH592456.1,NCBI,Capoeta erhani,-0.0,Capoeta turani,KU899114.1,-0.0,Capoeta turani,Belirsiz: başka türle aynı/eşit uzaklıkta
+MW649221.1,NCBI,Capoeta heratensis,-0.0,Capoeta capoeta,HM536852.1,-0.0,Capoeta capoeta,Belirsiz: başka türle aynı/eşit uzaklıkta
+MW649229.1,NCBI,Capoeta heratensis,-0.0,Capoeta capoeta,PX472986.1,-0.0,Capoeta capoeta,Belirsiz: başka türle aynı/eşit uzaklıkta
+MW649230.1,NCBI,Capoeta heratensis,0.00394,Capoeta capoeta,HM536852.1,0.00394,Capoeta capoeta,Belirsiz: başka türle aynı/eşit uzaklıkta
+MW649231.1,NCBI,Capoeta heratensis,-0.0,Capoeta capoeta,PX472986.1,-0.0,Capoeta capoeta,Belirsiz: başka türle aynı/eşit uzaklıkta
+MW649232.1,NCBI,Capoeta heratensis,-0.0,Capoeta capoeta,PX472986.1,-0.0,Capoeta capoeta,Belirsiz: başka türle aynı/eşit uzaklıkta
+MW649233.1,NCBI,Capoeta heratensis,-0.0,Capoeta capoeta,PX472986.1,-0.0,Capoeta capoeta,Belirsiz: başka türle aynı/eşit uzaklıkta
+MW649234.1,NCBI,Capoeta heratensis,-0.0,Capoeta capoeta,PX472986.1,-0.0,Capoeta capoeta,Belirsiz: başka türle aynı/eşit uzaklıkta
+MW649235.1,NCBI,Capoeta heratensis,-0.0,Capoeta capoeta,PX472986.1,-0.0,Capoeta capoeta,Belirsiz: başka türle aynı/eşit uzaklıkta
+MW649236.1,NCBI,Capoeta heratensis,-0.0,Capoeta capoeta,PX472986.1,-0.0,Capoeta capoeta,Belirsiz: başka türle aynı/eşit uzaklıkta
+MW649237.1,NCBI,Capoeta heratensis,-0.0,Capoeta capoeta,PX472986.1,-0.0,Capoeta capoeta,Belirsiz: başka türle aynı/eşit uzaklıkta
+MW649238.1,NCBI,Capoeta heratensis,-0.0,Capoeta capoeta,PX472986.1,-0.0,Capoeta capoeta,Belirsiz: başka türle aynı/eşit uzaklıkta
+MW649240.1,NCBI,Capoeta heratensis,-0.0,Capoeta capoeta,HM536852.1,-0.0,Capoeta capoeta,Belirsiz: başka türle aynı/eşit uzaklıkta
+MW649242.1,NCBI,Capoeta heratensis,-0.0,Capoeta capoeta,HM536852.1,-0.0,Capoeta capoeta,Belirsiz: başka türle aynı/eşit uzaklıkta
+MW649243.1,NCBI,Capoeta heratensis,-0.0,Capoeta capoeta,PX472986.1,-0.0,Capoeta capoeta,Belirsiz: başka türle aynı/eşit uzaklıkta
+MW649244.1,NCBI,Capoeta heratensis,-0.0,Capoeta capoeta,HM536852.1,-0.0,Capoeta capoeta,Belirsiz: başka türle aynı/eşit uzaklıkta
+MW649245.1,NCBI,Capoeta heratensis,-0.0,Capoeta capoeta,PX472986.1,-0.0,Capoeta capoeta,Belirsiz: başka türle aynı/eşit uzaklıkta
+KU312363.1,NCBI,Capoeta mandica,-0.0,Capoeta barroisi,GBMIN118451-17,-0.0,Capoeta barroisi,Belirsiz: başka türle aynı/eşit uzaklıkta
+KU312365.1,NCBI,Capoeta mandica,-0.0,Capoeta barroisi,GBMIN118451-17,-0.0,Capoeta barroisi,Belirsiz: başka türle aynı/eşit uzaklıkta
+KU312366.1,NCBI,Capoeta mandica,-0.0,Capoeta barroisi,GBMIN118451-17,-0.0,Capoeta barroisi,Belirsiz: başka türle aynı/eşit uzaklıkta
+KU312368.1,NCBI,Capoeta mandica,-0.0,Capoeta barroisi,GBMIN118451-17,-0.0,Capoeta barroisi,Belirsiz: başka türle aynı/eşit uzaklıkta
+KU564301.1,NCBI,Capoeta mandica,-0.0,Capoeta barroisi,GBMIN118451-17,-0.0,Capoeta barroisi,Belirsiz: başka türle aynı/eşit uzaklıkta
+KU564302.1,NCBI,Capoeta mandica,-0.0,Capoeta barroisi,GBMIN118451-17,-0.0,Capoeta barroisi,Belirsiz: başka türle aynı/eşit uzaklıkta
+KU899123.1,NCBI,Capoeta mandica,-0.0,Capoeta barroisi,GBMIN118451-17,-0.0,Capoeta barroisi,Belirsiz: başka türle aynı/eşit uzaklıkta
+KU899124.1,NCBI,Capoeta mandica,-0.0,Capoeta barroisi,GBMIN118451-17,-0.0,Capoeta barroisi,Belirsiz: başka türle aynı/eşit uzaklıkta
+KU899126.1,NCBI,Capoeta mandica,-0.0,Capoeta barroisi,GBMIN118451-17,-0.0,Capoeta barroisi,Belirsiz: başka türle aynı/eşit uzaklıkta
+KU899133.1,NCBI,Capoeta mandica,-0.0,Capoeta barroisi,GBMIN118451-17,-0.0,Capoeta barroisi,Belirsiz: başka türle aynı/eşit uzaklıkta
+CAPT001-10,BOLD,Capoeta pestai,-0.0,Capoeta mauricii,KJ552918.1,-0.0,Capoeta mauricii,Belirsiz: başka türle aynı/eşit uzaklıkta
+CAPT003-10,BOLD,Capoeta pestai,-0.0,Capoeta mauricii,KJ552918.1,-0.0,Capoeta mauricii,Belirsiz: başka türle aynı/eşit uzaklıkta
+CAPT004-10,BOLD,Capoeta pestai,-0.0,Capoeta mauricii,KJ552918.1,-0.0,Capoeta mauricii,Belirsiz: başka türle aynı/eşit uzaklıkta
+CAPT005-10,BOLD,Capoeta pestai,-0.0,Capoeta mauricii,KJ552918.1,-0.0,Capoeta mauricii,Belirsiz: başka türle aynı/eşit uzaklıkta
+CAPT006-10,BOLD,Capoeta pestai,-0.0,Capoeta mauricii,KJ552918.1,-0.0,Capoeta mauricii,Belirsiz: başka türle aynı/eşit uzaklıkta
+CAPT007-10,BOLD,Capoeta pestai,-0.0,Capoeta mauricii,KJ552918.1,-0.0,Capoeta mauricii,Belirsiz: başka türle aynı/eşit uzaklıkta
+CAPT009-10,BOLD,Capoeta pestai,-0.0,Capoeta mauricii,KT633596.1,-0.0,Capoeta mauricii,Belirsiz: başka türle aynı/eşit uzaklıkta
+CAPT010-10,BOLD,Capoeta pestai,-0.0,Capoeta mauricii,KJ552918.1,-0.0,Capoeta mauricii,Belirsiz: başka türle aynı/eşit uzaklıkta
+KJ552818.1,NCBI,Capoeta pestai,-0.0,Capoeta mauricii,KJ552918.1,-0.0,Capoeta mauricii,Belirsiz: başka türle aynı/eşit uzaklıkta
+KJ552841.1,NCBI,Capoeta pestai,-0.0,Capoeta mauricii,KJ552918.1,-0.0,Capoeta mauricii,Belirsiz: başka türle aynı/eşit uzaklıkta
+KJ553113.1,NCBI,Capoeta pestai,-0.0,Capoeta mauricii,KJ552918.1,-0.0,Capoeta mauricii,Belirsiz: başka türle aynı/eşit uzaklıkta
+KJ553138.1,NCBI,Capoeta pestai,-0.0,Capoeta mauricii,KJ552918.1,-0.0,Capoeta mauricii,Belirsiz: başka türle aynı/eşit uzaklıkta
+KJ553304.1,NCBI,Capoeta pestai,-0.0,Capoeta mauricii,KJ552918.1,-0.0,Capoeta mauricii,Belirsiz: başka türle aynı/eşit uzaklıkta
+KU899113.1,NCBI,Capoeta pestai,-0.0,Capoeta mauricii,KJ552918.1,-0.0,Capoeta mauricii,Belirsiz: başka türle aynı/eşit uzaklıkta
+MH592457.1,NCBI,Capoeta pestai,-0.0,Capoeta mauricii,KJ552918.1,-0.0,Capoeta mauricii,Belirsiz: başka türle aynı/eşit uzaklıkta
+MH592458.1,NCBI,Capoeta pestai,-0.0,Capoeta mauricii,KT633596.1,-0.0,Capoeta mauricii,Belirsiz: başka türle aynı/eşit uzaklıkta
+CAPT076-10,BOLD,Capoeta tinca,-0.0,Capoeta baliki,CAPT071-10,-0.0,Capoeta baliki,Belirsiz: başka türle aynı/eşit uzaklıkta
+CAPT077-10,BOLD,Capoeta tinca,-0.0,Capoeta baliki,CAPT071-10,-0.0,Capoeta baliki,Belirsiz: başka türle aynı/eşit uzaklıkta
+CAPT078-10,BOLD,Capoeta tinca,-0.0,Capoeta baliki,CAPT071-10,-0.0,Capoeta baliki,Belirsiz: başka türle aynı/eşit uzaklıkta
+CAPT079-10,BOLD,Capoeta tinca,-0.0,Capoeta baliki,CAPT071-10,-0.0,Capoeta baliki,Belirsiz: başka türle aynı/eşit uzaklıkta
+CAPT080-10,BOLD,Capoeta tinca,-0.0,Capoeta baliki,CAPT071-10,-0.0,Capoeta baliki,Belirsiz: başka türle aynı/eşit uzaklıkta
+KJ553168.1,NCBI,Capoeta tinca,-0.0,Capoeta baliki,CAPT071-10,-0.0,Capoeta baliki,Belirsiz: başka türle aynı/eşit uzaklıkta
+KJ553229.1,NCBI,Capoeta tinca,-0.0,Capoeta baliki,CAPT071-10,-0.0,Capoeta baliki,Belirsiz: başka türle aynı/eşit uzaklıkta
+MH592461.1,NCBI,Capoeta tinca,-0.0,Capoeta baliki,CAPT071-10,-0.0,Capoeta baliki,Belirsiz: başka türle aynı/eşit uzaklıkta
+MH592462.1,NCBI,Capoeta tinca,0.00196,Capoeta baliki,CAPT071-10,0.00196,Capoeta baliki,Belirsiz: başka türle aynı/eşit uzaklıkta
+CAPT022-10,BOLD,Capoeta turani,-0.0,Capoeta erhani,MH592456.1,-0.0,Capoeta erhani,Belirsiz: başka türle aynı/eşit uzaklıkta
+CAPT023-10,BOLD,Capoeta turani,-0.0,Capoeta erhani,MH592456.1,-0.0,Capoeta erhani,Belirsiz: başka türle aynı/eşit uzaklıkta
+CAPT024-10,BOLD,Capoeta turani,-0.0,Capoeta erhani,MH592456.1,-0.0,Capoeta erhani,Belirsiz: başka türle aynı/eşit uzaklıkta
+KJ553224.1,NCBI,Capoeta turani,-0.0,Capoeta erhani,MH592456.1,-0.0,Capoeta erhani,Belirsiz: başka türle aynı/eşit uzaklıkta
+KT633601.1,NCBI,Capoeta turani,-0.0,Capoeta erhani,MH592456.1,-0.0,Capoeta erhani,Belirsiz: başka türle aynı/eşit uzaklıkta
+KU312390.1,NCBI,Capoeta turani,-0.0,Capoeta erhani,MH592456.1,-0.0,Capoeta erhani,Belirsiz: başka türle aynı/eşit uzaklıkta
+KU312392.1,NCBI,Capoeta turani,-0.0,Capoeta erhani,MH592456.1,-0.0,Capoeta erhani,Belirsiz: başka türle aynı/eşit uzaklıkta
+KU312393.1,NCBI,Capoeta turani,-0.0,Capoeta erhani,MH592456.1,-0.0,Capoeta erhani,Belirsiz: başka türle aynı/eşit uzaklıkta
+KU312394.1,NCBI,Capoeta turani,-0.0,Capoeta erhani,MH592456.1,-0.0,Capoeta erhani,Belirsiz: başka türle aynı/eşit uzaklıkta
+KU893273.1,NCBI,Capoeta turani,-0.0,Capoeta erhani,MH592456.1,-0.0,Capoeta erhani,Belirsiz: başka türle aynı/eşit uzaklıkta
+KU893274.1,NCBI,Capoeta turani,-0.0,Capoeta erhani,MH592456.1,-0.0,Capoeta erhani,Belirsiz: başka türle aynı/eşit uzaklıkta
+KU893275.1,NCBI,Capoeta turani,-0.0,Capoeta erhani,MH592456.1,-0.0,Capoeta erhani,Belirsiz: başka türle aynı/eşit uzaklıkta
+KU899114.1,NCBI,Capoeta turani,-0.0,Capoeta erhani,MH592456.1,-0.0,Capoeta erhani,Belirsiz: başka türle aynı/eşit uzaklıkta
+CAPT043-10,BOLD,Capoeta umbla,0.00196,Capoeta damascina,OR038191.1,0.00196,Capoeta damascina,Belirsiz: başka türle aynı/eşit uzaklıkta
+CAPT044-10,BOLD,Capoeta umbla,-0.0,Capoeta damascina,OR038191.1,-0.0,Capoeta damascina,Belirsiz: başka türle aynı/eşit uzaklıkta
+CAPT045-10,BOLD,Capoeta umbla,-0.0,Capoeta damascina,OR038191.1,-0.0,Capoeta damascina,Belirsiz: başka türle aynı/eşit uzaklıkta
+CAPT149-12,BOLD,Capoeta umbla,0.00196,Capoeta damascina,OR038191.1,0.00196,Capoeta damascina,Belirsiz: başka türle aynı/eşit uzaklıkta
+KU899117.1,NCBI,Capoeta umbla,-0.0,Capoeta damascina,OR038191.1,-0.0,Capoeta damascina,Belirsiz: başka türle aynı/eşit uzaklıkta
+KU899121.1,NCBI,Capoeta umbla,0.00592,Capoeta damascina,MH592453.1,0.00592,Capoeta damascina,Belirsiz: başka türle aynı/eşit uzaklıkta
+MH592464.1,NCBI,Capoeta umbla,-0.0,Capoeta damascina,OR038191.1,-0.0,Capoeta damascina,Belirsiz: başka türle aynı/eşit uzaklıkta
+MH592465.1,NCBI,Capoeta umbla,-0.0,Capoeta damascina,OR038191.1,-0.0,Capoeta damascina,Belirsiz: başka türle aynı/eşit uzaklıkta
