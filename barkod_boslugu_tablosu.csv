@@ -1,0 +1,27 @@
+Tur,Ornek_Sayisi,Max_Tur_Ici_K2P,Min_Turler_Arasi_K2P,En_Yakin_Tur,Barkod_Boslugu_Var_Mi,Dogru_NN,Belirsiz_NN,Yanlis_NN
+Capoeta aculeata,14,0.0099,0.00196,Capoeta capoeta,False,14,0,0
+Capoeta anamisensis,2,0.0,0.01191,Capoeta trutta,True,2,0,0
+Capoeta angorae,2,0.0,-0.0,Capoeta damascina,False,0,2,0
+Capoeta antalyensis,10,0.00196,0.01797,Capoeta tinca,True,10,0,0
+Capoeta aydinensis,2,0.00196,-0.0,Capoeta bergamae,False,0,0,2
+Capoeta baliki,12,0.00988,-0.0,Capoeta tinca,False,7,5,0
+Capoeta banarescui,3,0.0366,-0.0,Capoeta capoeta,False,2,0,1
+Capoeta barroisi,14,0.01191,-0.0,Capoeta mandica,False,12,1,1
+Capoeta bergamae,12,0.02402,-0.0,Capoeta aydinensis,False,6,6,0
+Capoeta buhsei,6,0.00791,-0.0,Capoeta coadi,False,5,0,1
+Capoeta caelestis,20,0.00196,0.01389,Capoeta damascina,True,20,0,0
+Capoeta capoeta,48,0.02611,-0.0,Capoeta ekmekciae,False,28,18,2
+Capoeta coadi,9,-0.0,-0.0,Capoeta damascina,False,0,9,0
+Capoeta damascina,122,0.04537,-0.0,Capoeta umbla,False,106,14,2
+Capoeta ekmekciae,2,0.0,-0.0,Capoeta capoeta,False,0,2,0
+Capoeta erhani,16,0.0,-0.0,Capoeta turani,False,0,16,0
+Capoeta heratensis,27,0.00791,-0.0,Capoeta capoeta,False,11,16,0
+Capoeta mandica,13,0.00394,-0.0,Capoeta barroisi,False,3,10,0
+Capoeta mauricii,2,0.00196,-0.0,Capoeta pestai,False,0,0,2
+Capoeta oguzelii,1,,0.01188,Capoeta tinca,Değerlendirilemez (n=1),0,0,0
+Capoeta pestai,16,0.00197,-0.0,Capoeta mauricii,False,0,16,0
+Capoeta sieboldii,9,0.0099,0.02607,Capoeta banarescui,True,9,0,0
+Capoeta tinca,9,0.00196,-0.0,Capoeta baliki,False,0,9,0
+Capoeta trutta,22,0.00394,0.00592,Capoeta barroisi,True,22,0,0
+Capoeta turani,14,0.07791,-0.0,Capoeta erhani,False,0,13,1
+Capoeta umbla,9,0.00794,-0.0,Capoeta damascina,False,0,8,1
