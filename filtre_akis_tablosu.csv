@@ -1,0 +1,17 @@
+Grup,Adim,Kalan,Elenen,Aciklama
+BOLD,"Ham BOLD kaydı (Capoeta, COI-5P)",634,0,
+BOLD,COI-5P belirteci ve dizisi mevcut,634,0,
+BOLD,Uzunluk >= 500 bp,629,5,
+BOLD,N oranı <= %1,626,3,
+BOLD,"Tür adı belirsiz (cins düzeyi, sp., cf., melez) ayrıldı",592,34,
+BOLD,İç stop kodonu yok (Tablo 2),592,0,
+NCBI,Ham NCBI kaydı (Capoeta[Organism] AND (COI OR COX1)),415,0,
+NCBI,"RefSeq tam mitogenom kaydı (NC_), COI ayrı çıkarılmamış",413,2,"NC_031549.1, NC_031522.1"
+NCBI,< 500 bp,410,3,"OQ991983.1, PQ252645.1, PQ247136.1"
+NCBI,Melez kayıt (x),407,3,"KJ553297.1, KJ553141.1, KJ553129.1"
+NCBI,Tür adı belirsiz (sp.),401,6,"KJ553259.1, KJ553173.1, KJ553095.1, KJ553011.1, KJ552935.1, KJ552882.1"
+Birleşik,BOLD temiz + NCBI temiz (tekrarlar dahil),993,0,BOLD 592 + NCBI 401
+Birleşik,BOLD kaydı NCBI ile aynı kayıt (GenBank no / BOLD id eşleşmesi),619,374,
+Birleşik,BOLD kaydı NCBI ile birebir aynı dizi,567,52,Numarası farklı ama dizi aynı: aynı örnek iki kez sayılmasın diye
+Hizalama,Ortak 510 bp pencereyi tam kaplamayan kayıtlar çıkarıldı,416,151,Boşluksuz (gap-free) ortak pencere için
+Hizalama,"Dış grup eklendi (Luciobarbus: L. mursa, L. barbulus, L. graellsii)",419,0,Ham dış grup dosyasında 413 kayıt vardı; 3 tür temsilcisi
