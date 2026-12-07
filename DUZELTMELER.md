@@ -1,0 +1,8 @@
+# Eski sonuçlarda bulunan hatalar ve yapılan düzeltmeler (06.12.2026)
+
+1. **7 bozuk dizi.** `KU899122.1, KU948049.1, KU948047.1, KU934301.1, KU925896.1, KU892582.1, CAPT001-10` eski hizalamada dizinin bir bölümü ham diziyle uyuşmuyordu (rastgele benzeyen kısım, iç stop kodonları). Ham diziler sağlam. Bu yüzden *C. damascina* tür içi K2P'si 0,594, *C. pestai*'nin 0,294 görünüyordu; ağaçta 0,3–0,5 uzunlukta dallar oluşuyordu. Çözüm: tüm diziler ham halinden ortak pencereye yeniden yerleştirildi (COI'de indel olmadığından k-mer kaymasıyla). Sağlama: 333 sağlam dizinin yeniden yerleştirilmiş hali eski hizalamayla birebir aynı, K2P farkı < 1e-7.
+2. **Nedensiz eksik 79 kayıt.** Eski hizalama 337 kayıttı; 79 kayıt ortak pencereyi tam kapladığı halde yoktu. Kural açıkça yazıldı: "510 bp pencereyi tam kaplayan tüm kayıtlar" (416 kayıt). Kalan 151 kayıt 5' ucu kısa olduğu için gerçekten dışarıda (`hizalamaya_girmeyen_kayitlar.csv`).
+3. **Filtre akışı** artık BOLD 634 → 592, NCBI 415 → 401, birleşik 567 (BOLD tekrarları: 374 aynı kayıt + 52 birebir aynı dizi), hizalama 419 olarak eksiksiz ve kodla yeniden üretilebilir (`notebooks/01_...`, `02_...`).
+4. **Barkod boşluğu tablosu** düzeltilmiş verinin üzerinden yeniden hesaplandı. Alt türler cins+tür adına katıldı. n=1 olan tür (*C. oguzelii*) "değerlendirilemez" diye ayrıldı (eskiden "True"). Negatif sıfır ("-0.0") biçimi giderildi.
+5. **Şüpheli kayıt listesi** yeniden tanımlandı: eski liste 190 kaydı işaretliyordu (ortalamaları bozuk diziler şişiriyordu). Yeni ölçüt: en yakın komşusu başka tür olan kayıtlar; "Yanlış" (13) ve "Belirsiz/aynı haplotip" (145) diye ayrıldı.
+6. **Eski ML ağacı geçersiz** (bozuk dizileri içeriyordu): `notebooks/05_ML_IQTREE_Colab.md`'deki komutla yeniden kurulmalı.
